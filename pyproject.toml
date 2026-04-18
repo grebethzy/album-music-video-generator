@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "album-music-video-generator"
+version = "0.1.0"
+description = "Render full-album music videos from OrpheusDL downloads."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+album-video = "album_music_video_generator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

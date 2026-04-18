@@ -1,0 +1,30 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# External tools and private config
+OrpheusDL/
+config.local.toml
+*.local.toml
+
+# Generated/downloaded media
+downloads/
+renders/
+output/
+*.flac
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.mp4
+*.mov
+*.mkv
+*.lrc
+*.srt
+
+# OrpheusDL private state, in case it is copied here accidentally
+config/settings.json
+config/loginstorage.bin
+temp/

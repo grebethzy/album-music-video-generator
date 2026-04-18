@@ -1,0 +1,10 @@
+# Optional reference config for your own notes.
+# The current CLI uses command-line flags, so this file is not loaded automatically yet.
+
+orpheus_dir = "~/Downloads/music/OrpheusDL"
+output_dir = "./renders"
+font = "./assets/fonts/LXGWWenKai-Regular.ttf"
+font_name = "HanziPen SC"
+subtitle_fonts_dir = "~/Library/Fonts"
+width = 1920
+height = 1080
