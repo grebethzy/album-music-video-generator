@@ -45,7 +45,13 @@ source .venv/bin/activate
 python3 -m pip install -e .
 ```
 
-Print the local setup commands:
+Install OrpheusDL and the KKBOX module into this repo:
+
+```bash
+scripts/setup_orpheus.sh
+```
+
+Or print the local setup commands without running them:
 
 ```bash
 album-video setup-commands
@@ -59,7 +65,7 @@ The default local OrpheusDL location is:
 
 ## OrpheusDL Setup
 
-If you want a clean local install:
+The setup script runs:
 
 ```bash
 git clone https://github.com/OrfiTeam/OrpheusDL.git ./OrpheusDL
