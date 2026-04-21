@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-TARGET_DIR="${1:-$HOME/Downloads/music/OrpheusDL}"
+PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+TARGET_DIR="${1:-$PROJECT_DIR/OrpheusDL}"
 
 if [ -e "$TARGET_DIR" ]; then
   echo "Target already exists: $TARGET_DIR"

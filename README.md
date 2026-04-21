@@ -45,16 +45,16 @@ source .venv/bin/activate
 python3 -m pip install -e .
 ```
 
-Print the external setup commands:
+Print the local setup commands:
 
 ```bash
 album-video setup-commands
 ```
 
-The default external OrpheusDL location is:
+The default local OrpheusDL location is:
 
 ```text
-~/Downloads/music/OrpheusDL
+./OrpheusDL
 ```
 
 ## OrpheusDL Setup
@@ -62,9 +62,9 @@ The default external OrpheusDL location is:
 If you want a clean local install:
 
 ```bash
-git clone https://github.com/OrfiTeam/OrpheusDL.git ~/Downloads/music/OrpheusDL
-git clone https://github.com/uhwot/orpheusdl-kkbox.git ~/Downloads/music/OrpheusDL/modules/kkbox
-cd ~/Downloads/music/OrpheusDL
+git clone https://github.com/OrfiTeam/OrpheusDL.git ./OrpheusDL
+git clone https://github.com/uhwot/orpheusdl-kkbox.git ./OrpheusDL/modules/kkbox
+cd ./OrpheusDL
 python3 -m pip install -r requirements.txt
 python3 orpheus.py settings refresh
 ```
@@ -72,7 +72,7 @@ python3 orpheus.py settings refresh
 Then edit:
 
 ```text
-~/Downloads/music/OrpheusDL/config/settings.json
+./OrpheusDL/config/settings.json
 ```
 
 Do not commit that file. It can contain private account credentials.
